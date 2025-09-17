@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    
+   
+</head>
+<body>
+   
+    <nav class="nav-bar" id="navBar">
+        <div class="logo">
+                    <h1>WhatsApp</h1>
+        </div>
+         <div class="icons" id="icons"">
+                <img src="images/camera_11438312.png"  alt="Camera" id="cameraIcon" class="camera">
+                <input type="file" id="cameraInput" accept="image/*" capture="environment" style="display: none;">
+                <div><img src="images\search_4495773.png" alt="search" class="search" id="searchIcon">
+                <input type="text" id="searchInput" placeholder="Search..." style="display: none;">
+
+                </div>
+       
+        
+        <div class="menu-icon" onclick="toggleMenu()">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+
+        </div>
+
+        <ul id="navList">
+           
+                <li><a href="#">Groups</a></li>
+                <li><a href="#">New Broadcast</a></li>
+                <li><a href="#">Linked Device</a></li>
+                <li><a href="#">Starred</a></li>
+                <li><a href="#">Read all</a></li>
+                <li><a href="#">Settings</a></li>
+        </ul>
+
+    </nav>
+
+  <div class="select">
+ <ul id="filterList">
+  <li><a href="#">All</a></li>
+  <li><a href="#">Unread</a></li>
+  <li><a href="#">Favourite</a></li>
+  <li><a href="#">Groups</a></li>
+  <li class="add-btn" onclick="addItem()">+</li>
+</ul>
+
+
+
+
+
+
+</div>
+
+
+
+
+
+
+
+
+<div class="container">
+  <!-- Chat List View -->
+  <div class="chat-list" id="chatList">
+    <div class="chat-item" onclick="openChat('Lahiru', 'Hey, are you free today?')">
+      <img src="images/user_10976510.png" class="avatar" style="width:60px; height:60px;">
+      <div class="chat-info">
+        <p>Lahiru</p>
+        <p style="margin-left: 10px; font-size: 20px; opacity: 0.7;">Hey, are you free today?</p>
+      </div>
+      <span class="time">5:32 PM</span>
+    </div>
+
+    <div class="chat-item" onclick="openChat('Group Chat', 'You: Sure, see you there!')">
+      <img src="images/user_10976510.png" class="avatar" style="width:60px; height:60px;">
+      <div class="chat-info">
+        <p>Group Chat</p>
+        <p style="margin-left: 10px; font-size: 20px; opacity: 0.7;">You: Sure, see you there!</p>
+      </div>
+      <span class="time">4:10 PM</span>
+    </div>
+
+   
+
+<button class="add-btn-2" onclick="showAddContact()">+</button>
+
+<!-- Add a modal or form to input contact details -->
+<div id="add-contact-modal" style="display: none;">
+  <h2>Add New Contact</h2>
+  <form id="add-contact-form">
+    <label for="name">Name:</label>
+    <input type="text" id="name" name="name"><br><br>
+    <label for="phone">Phone Number:</label>
+    <input type="text" id="phone" name="phone"><br><br>
+    <button type="submit">Add Contact</button>
+  </form>
+</div>
+
+
+
+  
+  </div>
+
+
+  <!-- Fullscreen Chat View -->
+  <div class="chat-window" id="chatWindow">
+  <div class="chat-header" onclick="showProfile()">
+    <div class="first">
+    <button onclick="goBack()">←</button>
+    <img src="images/user_10976510.png" class="avatar">
+    <span id="chatHeader">Chat</span>
+
+    </div>
+   
+
+
+
+    <div class="menu-wrapper">
+         <!-- <div class="icons"> -->
+            <div><img src="images\video_15734408.png" alt="search" class="search"></div>
+            <div><img src="images\mobile_15468897.png" alt="call" class="camera" id="callIcon"></div>
+
+        <!-- </div> -->
+      <div class="menu-icon1" onclick="toggleMenu1()">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+     
+      <ul id="navList1" class="hidden">
+        <li><a href="#">View contact</a></li>
+        <li><a href="#">Search</a></li>
+        <li><a href="#">New group</a></li>
+        <li><a href="#">Media,links,and docs</a></li>
+        <li><a href="#">Mute notification</a></li>
+        <li><a href="#">Disappearing messages</a></li>
+        <li><a href="#">Chat theme</a></li>
+        <li><a href="#">More</a></li>
+
+      </ul>
+    </div>
+
+    <div id="profileModal" class="modals">
+        <div class="modal-content">
+            <span onclick="hideProfile()" class="close"> ×  </span>
+            <img src="images/user_10976510.png" alt="Profile" style="width: 150px; border-radius: 50%;">
+            <div>
+                <h2>Lahiru Dilshan Rathnayake</h2>
+                <h3>+94 726848901</h3>
+                <div style="display: flex; justify-content: center; gap: 40px;">
+                  <div>
+                    <img src="images/mobile_15468897.png" alt="call-icon" style="width: 20px; height: 20px;">
+                  </div>
+                  <div>
+                    <img src="images\video_15734408.png" alt="video-icon" style="width: 20px; height: 20px;">
+                  </div>
+                  <div>
+                    <img src="images\search_4495773.png" alt="search-icon" style="width: 20px; height: 20px;">
+                  </div>
+                  
+                </div>
+                <h3>Hey there! I am using WhatsApp.</h3>
+            </div>
+            
+
+        </div>
+        </div>
+  </div>
+
+
+
+ <div class="chat-input">
+  <div class="message-box">
+    <div class="left-icon">
+      <img src="images/gallery_17583741.png" alt="gallery" class="icon" id="galleryIcon">
+      <input type="file" id="galleryInput" accept="image/*" style="display: none;">
+    </div>
+
+    <input type="text" id="messageInput" placeholder="Type a message..."  class="types" style="font-size: 20px; padding-left: 60px;"/>
+
+    <div class="right-icons">
+        <div class="attachment-wrapper">
+         <img src="images/link_13172352.png" class="icon" alt="Attach" id="attachIcon">
+         <input type="file" id="fileInput" style="display: none;" multiple>
+        </div>
+      <img src="images/camera_11438312.png" class="icon" alt="Camera" id="cameraIcon">
+      <input type="file" id="cameraInput" accept="image/*" capture="environment" style="display: none;">
+    </div>
+  </div>
+
+
+  <button onclick="sendMessage()"><img src="images\arrow_15506443.png" alt="send" style="width: 20px; height: 20px;"></button>
+</div>
+
+  <div class="chat-body" id="chatBody"></div>
+</div>
+
+
+
+
+
+    <footer id="footer">
+  <ul class="footer-menu">
+    <li class="content">
+      <a href="index.html" class="footer-link">
+        <img src="images/chat-bubble_10322276.png" alt="chat" class="image">
+        <span style="font-size: 20px;">Chats</span>
+      </a>
+    </li>
+    <li class="content">
+      <a href="update.html" class="footer-link">
+        <img src="images/reload_1517449.png" alt="update" class="image">
+        <span style="font-size: 20px; ">Updates</span>
+      </a>
+    </li>
+    <li class="content">
+      <a href="communitity.html" class="footer-link">
+        <img src="images/slack_2111802.png" alt="community" class="image">
+        <span style="font-size: 20px;">Communities</span>
+      </a>
+</li>
+    <li class="content">
+      <a href="calls.html" class="footer-link">
+        <img src="images/mobile_15468897.png" alt="calls" class="image">
+        <span style="font-size: 20px;">Calls</span>
+      </a>
+    </li>
+  </ul>
+</footer>
+
+
+ <script src="script.js"></script>
+
+</body>
+</html>

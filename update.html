@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="nav-bar" id="navBar">
+        <div class="logo">
+                    <h1 style="color: white;">Updates</h1>
+        </div>
+         <div class="icons">
+            <div><img src="images\search_4495773.png" alt="search" class="search"></div>
+       
+        
+        <div class="menu-icon" onclick="toggleMenu()">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+
+        </div>
+        
+        <ul id="navList">
+           
+                <li><a href="#">Create Channel</a></li>
+                <li><a href="#">Status Privacy</a></li>
+                <li><a href="#">Starred</a></li>
+                <li><a href="#">Settings</a></li>
+                
+        </ul>
+
+    </nav>
+
+    
+
+
+
+    <div id="follow-section">
+        <div>
+            <h1 style="color: white; margin-left: 20px; margin-top: 120px; font-size: 40px;">Status</h1>
+        </div>
+
+        <div class="status-content" style="margin-left: 20px; ">
+
+
+            <div class="status-subContent" >
+                <div class="avatar-wrapper" style="cursor: pointer;">
+                    <img src="images/user_10976510.png" class="avatar">
+                    <small class="plus">+</small>
+                </div>
+
+                <p><small style="color: white; font-size: 18px;">Add Status</small></p> 
+            </div>
+
+
+
+
+                <div class="status-subContent">
+
+                    <div class="avatar-wrapper">
+                        <img src="images/user_10976510.png" class="avatar">
+                   </div>
+
+                   <p><small class="names" style="font-size: 20px;">Lahiru</small></p> 
+
+                </div>
+
+
+                 <div class="status-subContent">
+
+                    <div class="avatar-wrapper">
+                        <img src="images/user_10976510.png" class="avatar">
+                   </div>
+
+                   <p><small class="names" style="font-size: 18px;">Lahiru</small></p> 
+
+                </div>
+
+
+                 <div class="status-subContent">
+
+                    <div class="avatar-wrapper">
+                        <img src="images/user_10976510.png" class="avatar">
+                   </div>
+
+                   <p><small class="names" style="font-size: 18px;">Lahiru</small></p> 
+
+                </div>
+
+
+                 <div class="status-subContent">
+
+                    <div class="avatar-wrapper">
+                        <img src="images/user_10976510.png" class="avatar">
+                   </div>
+
+                   <p><small class="names" style="font-size: 18px;">Lahiru</small></p> 
+
+                </div>
+
+
+                 <div class="status-subContent">
+
+                    <div class="avatar-wrapper">
+                        <img src="images/user_10976510.png" class="avatar">
+                   </div>
+
+                   <p><small class="names" style="font-size: 18px;">Lahiru</small></p> 
+
+                </div>
+
+
+                 <div class="status-subContent">
+
+                    <div class="avatar-wrapper">
+                        <img src="images/user_10976510.png" class="avatar">
+                   </div>
+
+                   <p><small class="names" style="font-size: 20px;">Lahiru</small></p> 
+
+                </div>
+
+                 <div class="status-subContent">
+
+                    <div class="avatar-wrapper">
+                        <img src="images/user_10976510.png" class="avatar">
+                   </div>
+
+                   <p><small class="names" style="font-size: 20px;">Lahiru</small></p> 
+
+                </div>
+
+
+                 
+                
+        </div>
+    </div>
+
+
+<div id="follow-section2">
+    <div class="Channels">
+        <div class="subChannel"><h1 style="color: white; margin-left: 20px; font-size: 40px;">Channels</h1></div>
+        <div class="subChannel"><h3 style="color: white; margin-left: 280px; font-size: 30px; margin-top: 45px;">Explore</h3></div>
+    </div>
+<div class="Channel">
+    
+    <div class="chat-item" onclick="openChatFollow('Group Chat', 'You: Sure, see you there!')" >
+      <img src="images\whatsapp_124034.png" class="avatar">
+      <div class="chat-info">
+        <h4 style="font-size: 25px;">WhatsApp</h4>
+        <p style="opacity: 0.8;margin-left: 10px; font-size: 15px;">You: Sure, see you there!</p>
+      </div>
+      <span class="time">11/07/2025</span>
+    </div>
+</div>
+
+
+
+
+
+<div class="follow">
+    <small style="color: white; margin-left: 20px; opacity: 0.8; font-size: 32px;">Find channels to follow</small>
+    
+
+
+
+    <div class="Channel" style="margin: 20px  auto;" id="chatFollowList">
+    
+    <div class="chat-item" onclick="openChatFollow('Group Chat', 'You: Sure, see you there!')" >
+      <img src="images/user_10976510.png" class="avatar">
+      <div class="chat-info">
+        <h4 style="font-size: 25px;">WhatsApp</h4>
+        <p style="opacity: 0.8;margin-left: 10px; font-size: 15px;">24K followers</p>
+      </div>
+      <button class="follow-btn" >Follow</button>
+    </div>
+
+     <div class="chat-item" onclick="openChatFollow('Group Chat', 'You: Sure, see you there!')" >
+      <img src="images/user_10976510.png" class="avatar">
+      <div class="chat-info">
+        <h4 style="font-size: 25px;">WhatsApp</h4>
+        <p style="opacity: 0.8;margin-left: 10px; font-size: 15px;">24K followers</p>
+      </div>
+      <button class="follow-btn">Follow</button>
+    </div>
+
+     <div class="chat-item" onclick="openChatFollow('Group Chat', 'You: Sure, see you there!')" >
+      <img src="images/user_10976510.png" class="avatar">
+      <div class="chat-info">
+        <h4 style="font-size: 25px;">WhatsApp</h4>
+        <p style="opacity: 0.8;margin-left: 10px; font-size: 15px;">24K followers</p>
+      </div>
+      <button class="follow-btn">Follow</button>
+    </div>
+    
+
+    <button class="explore-btn" style="margin-left: 20px;">Explore more</button>
+
+
+    <div class="click">
+         <a href="#"><img class="click-btn-pen" src="images\pen_581848.png" alt="pen"></a>
+         <a href="#"><img class="click-btn-camera" src="images\camera_11438312.png" alt="camera"></a>
+
+    </div>
+
+    </div>
+
+    
+
+</div>
+</div>
+    
+<!-- ------------------------------------------------ -->
+
+
+
+<div class="chat-window" id="chat-follow">
+  <div class="chat-header" onclick="showProfile()">
+    <div class="first">
+      <button onclick="goBackFollow()">←</button>
+      <img src="images/user_10976510.png" class="avater" style="width: 40px; height: 40px;">
+      <span id="chatHeader" style="margin-bottom: 10px;">chat</span>
+    </div>
+  
+
+
+  <div class="menu-wrapper">
+
+    <div class="menu-icon1" onclick="toggleMenu1()">
+      <span style="width: 4px; height: 4px;"></span>
+      <span style="width: 4px; height: 4px;"></span>
+      <span style="width: 4px; height: 4px;"></span>
+    </div>
+
+    <ul id="navList1" class="hidden">
+      <li><a href="#">Channel info</a></li>
+      <li><a href="#">Share</a></li>
+      <li><a href="#">Report</a></li>
+    </ul>
+  </div>
+</div>
+<div class="chat-body" id="chatFollowBody"></div>
+
+</div>
+
+
+
+
+
+<!-- --------------------------------------------------------- -->
+
+
+
+
+
+    <footer id="footer">
+  <ul class="footer-menu">
+    <li class="content">
+      <a href="index.html" class="footer-link">
+        <img src="images/chat-bubble_10322276.png" alt="chat">
+        <span style="font-size: 20px;">Chats</span>
+      </a>
+    </li>
+    <li class="content">
+      <a href="update.html" class="footer-link">
+        <img src="images/reload_1517449.png" alt="update">
+        <span style="font-size: 20px;">Updates</span>
+      </a>
+    </li>
+    <li class="content">
+      <a href="communitity.html" class="footer-link">
+        <img src="images/slack_2111802.png" alt="community">
+        <span style="font-size: 20px;">Communities</span>
+      </a>
+    </li>
+    <li class="content">
+      <a href="calls.html" class="footer-link">
+        <img src="images/mobile_15468897.png" alt="calls">
+        <span style="font-size: 20px;">Calls</span>
+      </a>
+    </li>
+  </ul>
+</footer>
+
+
+    <script src="script.js"></script>
+</body>
+</html>

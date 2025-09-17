@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+     <nav class="nav-bar" id="navBar">
+        <div class="logo">
+                    <h1 style="color: white;">Calls</h1>
+        </div>
+         <div class="icons">
+            <div><img src="images\search_4495773.png" alt="search" class="search"></div>
+       
+        
+        <div class="menu-icon" onclick="toggleMenu()">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+
+        </div>
+        
+        <ul id="navList">
+           
+                <li><a href="#">Clear call logs</a></li>
+                
+                <li><a href="#">Settings</a></li>
+                
+        </ul>
+
+    </nav>
+
+
+
+    <div style="margin-bottom: 80px; background-color: #2C2F33;" class="call-content">
+        <div class="call-topic">
+            <div class="call-topic-content"><h2 style="font-size: 30px;">Favourite</h2></div>
+            <div class="call-topic-content"><small style="font-size: 20px; margin-right: 30px;">More</small></div>
+        </div>
+
+
+        <div class="chat-item" onclick="openChat('Group Chat', 'You: Sure, see you there!')" >
+      <img src="images/user_10976510.png" class="avatar large-avater">
+      <div class="chat-info">
+        <h4 style="font-size: 30px;">WhatsApp</h4>
+      </div>
+      <img src="images\video_15734408.png" alt="camera" class="camera large-camera">
+    </div>
+       
+
+
+     <div class="chat-item" onclick="openChat('Group Chat', 'You: Sure, see you there!')" >
+      <img src="images/user_10976510.png" class="avatar large-avater">
+      <div class="chat-info">
+        <h4 style="font-size: 30px;">WhatsApp</h4>
+      </div>
+      <img src="images\chat_4210381.png" alt="camera" class="camera large-camera">
+    </div>
+
+
+
+    <div class="chat-item" onclick="openChat('Group Chat', 'You: Sure, see you there!')" >
+      <img src="images/user_10976510.png" class="avatar large-avater">
+      <div class="chat-info">
+        <h4 style="font-size: 30px;">WhatsApp</h4>
+      </div>
+      <img src="images/mobile_15468897.png" alt="camera" class="camera large-camera">
+    </div>
+       
+     <h2 style="color: white; margin-left: 20px; font-size: 30px; ">Recent</h2>
+
+
+     <div class="chat-item" onclick="openChat('Group Chat', 'You: Sure, see you there!')" >
+      <img src="images/user_10976510.png" class="avatar large-avater">
+      <div class="chat-info">
+        <h4 style="font-size: 30px;">WhatsApp</h4>
+      </div>
+      <img src="images/mobile_15468897.png" alt="camera" class="camera large-camera">
+    </div>
+
+    
+        <div class="chat-item" onclick="openChat('Group Chat', 'You: Sure, see you there!')" >
+      <img src="images/user_10976510.png" class="avatar large-avater">
+      <div class="chat-info">
+        <h4 style="font-size: 30px;">WhatsApp</h4>
+      </div>
+      <img src="images\video_15734408.png" alt="camera" class="camera large-camera">
+    </div>
+
+
+
+    </div>
+
+
+<div class="click">
+         <a href="#"><img class="click-btn-camera" src="images/mobile_15468897.png" alt="camera" style="border-radius: 20%; margin-right: 30px;"></a>
+
+    </div>
+
+   <footer id="footer">
+  <ul class="footer-menu">
+    <li class="content">
+      <a href="index.html" class="footer-link">
+        <img src="images/chat-bubble_10322276.png" alt="chat">
+        <span style="font-size: 20px;">Chats</span>
+      </a>
+    </li>
+    <li class="content">
+      <a href="update.html" class="footer-link">
+        <img src="images/reload_1517449.png" alt="update">
+        <span style="font-size: 20px;">Updates</span>
+      </a>
+    </li>
+    <li class="content">
+      <a href="communitity.html" class="footer-link">
+        <img src="images/slack_2111802.png" alt="community">
+        <span style="font-size: 20px;">Communities</span>
+      </a>
+</li>
+    <li class="content">
+      <a href="calls.html" class="footer-link">
+        <img src="images/mobile_15468897.png" alt="calls">
+        <span style="font-size: 20px;">Calls</span>
+      </a>
+    </li>
+  </ul>
+</footer>
+
+
+    <script src="script.js"></script>
+</body>
+</html>

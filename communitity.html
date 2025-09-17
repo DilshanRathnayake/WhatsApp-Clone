@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+     <nav class="nav-bar" id="navBar">
+        <div class="logo">
+                    <h1 style="color: white;">Communities</h1>
+        </div>
+         <div class="icons">
+       
+        
+        <div class="menu-icon" onclick="toggleMenu()">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+
+        </div>
+        
+        <ul id="navList">
+           
+                <li><a href="#">Settings</a></li>
+                
+        </ul>
+
+    </nav>
+    
+<div class="add-community">
+
+
+<div class="chat-item" onclick="openChat('Group Chat', 'You: Sure, see you there!')"  style="background-color: #2C2F33;">
+      <img src="images\group_8078325.png" class="avatar" style="width: 58px; height:  58px;">
+      <small class="community-plus" >+</small>
+      <div class="chat-info">
+        <h4 style="font-size: 28px;">New community</h4>
+      </div>
+    </div>
+
+
+</div>
+
+
+
+
+<div style="margin-top: 30px; background-color: #2C2F33;">
+
+    <div class="chat-item" onclick="openChat('Group Chat', 'You: Sure, see you there!')" >
+      <img src="images\group_8078325.png" class="avatar" style="width: 58px; height:  58px;">
+      <div class="chat-info">
+        <h4 style="font-size: 28px;">WhatsApp Community</h4>
+      </div>
+    </div>
+
+
+     <div class="chat-item" onclick="openChat('Group Chat', 'You: Sure, see you there!')" >
+      <img src="images\megaphone_10149525.png" class="avatar" style="width: 58px; height:  58px;">
+      <div class="chat-info">
+        <h4 style="font-size: 24px; opacity: 0.8;">Announcement</h4>
+        <p style="opacity: 0.8; font-size: 16px; margin-left: 2px;">You: Sure, see you there!</p>
+      </div>
+      <span class="time">11/07/2025</span>
+    </div>
+
+
+     <!-- View All Button -->
+  <div class="view-all" onclick="alert('Show all groups')">
+    <img src="images\right-chevron_10709914.png" style="width: 30px; height: 30px; margin-left: 30px;">
+
+    <p style="font-size:18px; margin-left: 10px; opacity: 0.8;">View all</p>
+
+
+</div>
+
+
+     <footer id="footer">
+  <ul class="footer-menu">
+    <li class="content">
+      <a href="index.html" class="footer-link">
+        <img src="images/chat-bubble_10322276.png" alt="chat">
+        <span style="font-size: 20px;">Chats</span>
+      </a>
+    </li>
+    <li class="content">
+      <a href="update.html" class="footer-link">
+        <img src="images/reload_1517449.png" alt="update">
+        <span style="font-size: 20px;">Updates</span>
+      </a>
+    </li>
+    <li class="content">
+      <a href="communitity.html" class="footer-link">
+        <img src="images/slack_2111802.png" alt="community">
+        <span style="font-size: 20px;">Communities</span>
+      </a>
+</li>
+    <li class="content">
+      <a href="calls.html" class="footer-link">
+        <img src="images/mobile_15468897.png" alt="calls">
+        <span style="font-size: 20px;">Calls</span>
+      </a>
+    </li>
+  </ul>
+</footer>
+
+
+
+    <script src="script.js"></script>
+</body>
+</html>
